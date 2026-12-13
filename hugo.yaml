@@ -1,7 +1,7 @@
-baseURL: "https://nacno-toporiame.github.io/"
+baseURL: "https://bar-resoluti.onl/"
 locale: "en-dk"
 title: "NaCNO's magic scroll"
-copyright: "NaCNO"
+copyright: "NaCNO (Roxanne Huang)"
 theme: 'stack'
 enableRobotsTXT: true
 
